@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms minkowski_spacetime_ledger_reentrancy_blocked
+#print axioms minkowski_spacetime_ledger_underpaid_rejected
+#print axioms minkowski_spacetime_ledger_zero_owner_rejected
+#print axioms minkowski_spacetime_ledger_mint_preserves_cap
+#print axioms minkowski_spacetime_ledger_mint_conserves_supply_diff
+end LeanVerify
